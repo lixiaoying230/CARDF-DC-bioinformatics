@@ -1,0 +1,16 @@
+experimental_round,donor,treatment,control,treatment_sample,control_sample,treatment_score,matched_control_score,delta_score,score_definition
+1,one shared donor,Dec,UT,Dec_1,UT_1,0.476982131,-0.545794318,1.02277645,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+2,one shared donor,Dec,UT,Dec_2,UT_2,0.477011414,-0.520307819,0.997319234,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+3,one shared donor,Dec,UT,Dec_3,UT_3,0.541981848,-0.459398725,1.00138057,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+1,one shared donor,Fc,UT,Fc_1,UT_1,-0.275687162,-0.545794318,0.270107156,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+2,one shared donor,Fc,UT,Fc_2,UT_2,-0.315155775,-0.520307819,0.205152045,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+3,one shared donor,Fc,UT,Fc_3,UT_3,-0.250784609,-0.459398725,0.208614116,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+1,one shared donor,DF,UT,DF_1,UT_1,0.290142459,-0.545794318,0.835936777,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+2,one shared donor,DF,UT,DF_2,UT_2,0.302275341,-0.520307819,0.822583161,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+3,one shared donor,DF,UT,DF_3,UT_3,0.260240959,-0.459398725,0.719639684,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+1,one shared donor,LPS,UT,LPS_1,UT_1,0.276684735,-0.545794318,0.822479053,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+2,one shared donor,LPS,UT,LPS_2,UT_2,0.274014151,-0.520307819,0.794321971,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+3,one shared donor,LPS,UT,LPS_3,UT_3,0.286637531,-0.459398725,0.746036256,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+1,one shared donor,CAR,MK,CAR_1,MK_1,0.56572875,-0.932930707,1.49865946,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+2,one shared donor,CAR,MK,CAR_2,MK_2,0.648625299,-0.768814118,1.41743942,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
+3,one shared donor,CAR,MK,CAR_3,MK_3,0.588558222,-0.92000961,1.50856783,mean of gene-wise log2(FPKM+1) Z-scores across all 21 samples; ddof=0
