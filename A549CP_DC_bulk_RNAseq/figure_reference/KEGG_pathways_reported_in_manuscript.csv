@@ -1,0 +1,36 @@
+comparison_code,figure_order,pathway_name
+DFvsDEC,1,Cytokine-cytokine receptor interaction
+DFvsDEC,2,Proteasome
+DFvsDEC,3,RIG-I-like receptor signaling pathway
+DFvsDEC,4,JAK-STAT signaling pathway
+DFvsDEC,5,NF-kappa B signaling pathway
+DFvsDEC,6,TNF signaling pathway
+DFvsDEC,7,Toll-like receptor signaling pathway
+DFvsDEC,8,NOD-like receptor signaling pathway
+DFvsDEC,9,PI3K-Akt signaling pathway
+DFvsDEC,10,Phagosome
+DFvsDEC,11,C-type lectin receptor signaling pathway
+DFvsDEC,12,Antigen processing and presentation
+DFvsFC,1,Cytokine-cytokine receptor interaction
+DFvsFC,2,Proteasome
+DFvsFC,3,RIG-I-like receptor signaling pathway
+DFvsFC,4,JAK-STAT signaling pathway
+DFvsFC,5,TNF signaling pathway
+DFvsFC,6,Toll-like receptor signaling pathway
+DFvsFC,7,NOD-like receptor signaling pathway
+DFvsFC,8,NF-kappa B signaling pathway
+DFvsFC,9,PI3K-Akt signaling pathway
+DFvsFC,10,C-type lectin receptor signaling pathway
+DFvsFC,11,Antigen processing and presentation
+FCvsMK,1,Cytokine-cytokine receptor interaction
+FCvsMK,2,Viral protein interaction with cytokine and cytokine receptor
+FCvsMK,3,IL-17 signaling pathway
+FCvsMK,4,NF-kappa B signaling pathway
+FCvsMK,5,Intestinal immune network for IgA production
+FCvsMK,6,FoxO signaling pathway
+FCvsMK,7,Insulin secretion
+DECvsMK,1,Complement and coagulation cascades
+DECvsMK,2,Viral protein interaction with cytokine and cytokine receptor
+DECvsMK,3,ECM-receptor interaction
+DECvsMK,4,Cholesterol metabolism
+DECvsMK,5,GnRH secretion
