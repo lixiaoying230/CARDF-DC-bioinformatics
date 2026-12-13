@@ -1,0 +1,16 @@
+Provider source table: 61,686 gene records; 61,686 unique gene IDs.
+Samples: MK1–MK3, DEC1–DEC3, FC1–FC3, DF1–DF3 (12 samples).
+Biological design: 4 groups × 3 biological replicates.
+Confirmed mapping: MK=Mock-DC; DEC=CARD-DC; FC=CARF-DC; DF=CARDF-DC.
+Genes with non-zero counts in at least one sample: 37,798.
+Provider-exported pairwise comparisons: FCvsMK, DECvsMK, DFvsMK, DFvsFC, DFvsDEC.
+Four-group heatmap selected genes: 25 (symbols transcribed from the submitted figure).
+Gene-list counts (recreated from provider export):
+  DECvsMK_heatmap: 53
+  FCvsMK_heatmap: 41
+  DFvsDEC_KEGG: 3,882
+  DFvsFC_KEGG: 3,781
+  DECvsMK_KEGG: 154
+  FCvsMK_KEGG: 129
+
+Four-group heatmap gene symbols: CD80, CD86, CD83, CD40, CCR7, TNFSF4, TNFSF9, TNF, IL1A, IL1B, IL6, IL12A, IL12B, IL18, CCL2, CCL4, CCL5, CXCL8, CXCL10, CXCL11, IL10, PDCD1LG2, VSIR, LILRB1, LILRB2
