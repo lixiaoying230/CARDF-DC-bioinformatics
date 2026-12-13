@@ -1,0 +1,21 @@
+comparison_code,pathway_name
+CARV_vs_CARDF,Cell adhesion molecules
+CARV_vs_CARDF,Antigen processing and presentation
+CARV_vs_CARDF,Cytokine-cytokine receptor interaction
+CARV_vs_CARDF,Hematopoietic cell lineage
+CARV_vs_CARDF,JAK-STAT signaling pathway
+CARV_vs_CARDF,Natural killer cell mediated cytotoxicity
+CARV_vs_CARDF,Th1 and Th2 cell differentiation
+CARV_vs_CARDF,Phagosome
+CARV_vs_CARDF,NOD-like receptor signaling pathway
+CARV_vs_CARDF,Th17 cell differentiation
+CARV_vs_G12V,RIG-I-like receptor signaling pathway
+CARV_vs_G12V,Th1 and Th2 cell differentiation
+CARV_vs_G12V,Cell adhesion molecules
+CARV_vs_G12V,Th17 cell differentiation
+CARV_vs_G12V,Cytokine-cytokine receptor interaction
+CARV_vs_G12V,Antigen processing and presentation
+CARV_vs_G12V,TNF signaling pathway
+CARV_vs_G12V,NOD-like receptor signaling pathway
+CARV_vs_G12V,Hematopoietic cell lineage
+CARV_vs_G12V,JAK-STAT signaling pathway

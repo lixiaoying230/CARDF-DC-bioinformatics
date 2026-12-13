@@ -1,0 +1,23 @@
+Repository data inventory
+
+Input matrices:
+- data/expression/gene_counts.csv: 61,930 genes x 12 selected samples (plus gene_id).
+- data/expression/FPKM_matrix.csv: 61,930 genes x 12 selected samples (plus gene_id).
+- data/annotation/gene_annotation.csv: gene annotation corresponding to the same 61,930 gene rows.
+
+Metadata:
+- metadata/sample_metadata.csv: 12 samples, four groups, three biological replicates per group.
+- metadata/comparison_manifest.csv: two manuscript contrasts and filtering thresholds.
+
+Figure references:
+- data/gene_lists/FOUR_GROUP_HEATMAP_selected_genes.csv: 25 selected genes.
+- data/gene_lists/CARV_vs_CARDF_selected_genes.csv: 18 selected genes.
+- data/gene_lists/CARV_vs_G12V_selected_genes.csv: 26 selected genes.
+- data/figure_reference/KEGG_pathways_reported_in_manuscript.csv: pathway names shown in the two manuscript panels.
+
+Scripts:
+- scripts/01_differential_expression.R
+- scripts/02_generate_heatmaps.R
+- scripts/03_kegg_enrichment.R
+
+The original provider export contained additional sample columns and a pairwise-statistics field not used for these selected 12-sample contrasts. Only the selected 12 samples and required gene annotation are included here.
