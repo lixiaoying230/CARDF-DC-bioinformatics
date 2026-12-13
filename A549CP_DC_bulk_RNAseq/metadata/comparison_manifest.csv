@@ -1,0 +1,6 @@
+comparison_code,numerator_group_code,denominator_group_code,numerator_group,denominator_group,use_in_repository
+DECvsMK,DEC,MK,CARD-DC,Mock-DC,DEG heatmap; upregulated-gene KEGG input
+FCvsMK,FC,MK,CARF-DC,Mock-DC,DEG heatmap; upregulated-gene KEGG input
+DFvsDEC,DF,DEC,CARDF-DC,CARD-DC,Upregulated-gene KEGG input
+DFvsFC,DF,FC,CARDF-DC,CARF-DC,Upregulated-gene KEGG input
+DFvsMK,DF,MK,CARDF-DC,Mock-DC,Provider-exported comparison; included for completeness
