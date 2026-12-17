@@ -1,0 +1,10 @@
+﻿analysis_no,analysis_name,analysis_source_or_display,samples_or_comparison,definition_or_notes
+1,Clonality Index,Vendor-generated result,All samples for which ImmuQuad supplied the metric,Formula and interpretation are documented in docs/analysis_methods.md.
+2,Number of Newly Expanding Clones,Study-specific comparison,Each patient: D0 versus the designated post-treatment sample used in the manuscript (D14 or 1M),New CDR3.AA.Sequence in post-treatment sample; post-treatment Clone.Count ≥3. Exact comparison pairs to be linked to figure panels when final result tables are added.
+3,Persistent Newly Expanding TCRβ Clones,Longitudinal tracking,"A1-2: 24-09-00048B (D0), 24-09-00049B (1M), 24-11-00065B (3M), 24-11-00066B (4M)","Absent at D0 and Clone.Count ≥3 at each of 1M, 3M, and 4M; sum Clone.Fraction for this persistent set at each time point."
+3,Persistent Newly Expanding TCRβ Clones,Longitudinal tracking,"A3-4: 24-07-00087B (D0), 24-02-00003B (D14), 25-07-00011B (1M), 25-07-00012B (7M)","Absent at D0 and Clone.Count ≥3 at each of D14, 1M, and 7M; sum Clone.Fraction for this persistent set at each time point."
+4,Intratumoral clonotype overlap,Venn diagram,A2-2 tumor: 23-08-00067B (baseline) versus 23-08-00068B (post D14),CDR3.AA.Sequence set overlap; no additional Clone.Count threshold specified.
+5,Intratumoral clonotype frequency bubble plots,Vendor-generated figure,A2-2 tumor: 23-08-00067B (baseline) and 23-08-00068B (post D14),Bubble plots supplied by ImmuQuad.
+6a,TSA-associated clones / TSA-associated hyperexpanded clones,In vitro co-culture TCR-seq,23-08-00064B (CARDF-TSA-DC) versus 26-07-00269B (CARDF-DC),TSA-associated: detected in CARDF-TSA-DC and not detected in CARDF-DC; hyperexpanded threshold Clone.Count ≥10 in CARDF-TSA-DC.
+6b,Tumor newly expanding clones,Tumor TCR-seq,23-08-00067B (tumor baseline) versus 23-08-00068B (tumor post D14),Detected only in tumor post D14 and Clone.Count ≥3 in tumor post D14.
+6c,Overlap of TSA-associated hyperexpanded and tumor newly expanding clones,Venn diagram,"23-08-00064B, 26-07-00269B, 23-08-00067B, 23-08-00068B",Compare CDR3.AA.Sequence sets from the two independently defined clone groups.

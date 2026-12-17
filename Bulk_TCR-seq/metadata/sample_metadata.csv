@@ -1,0 +1,28 @@
+﻿GSA_Human_sample_ID,study_sample_label,patient_series,patient_sample_id,timepoint,sample_material,sample_context,condition,notes
+24-07-00088B,A1-1 D0,A1,A1-1,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-07-00089B,A1-1 1M,A1,A1-1,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-01-00029B,A1-1 D0 new,A1,A1-1,D0 new,Not specified in supplied sample inventory,Longitudinal patient sample,Additional D0-labelled sample,Original study label preserved exactly as supplied.
+24-09-00048B,A1-2 D0,A1,A1-2,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-09-00049B,A1-2 1M,A1,A1-2,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-11-00065B,A1-2 3M,A1,A1-2,3M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-11-00066B,A1-2 4M,A1,A1-2,4M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-09-00051B,A1-3 D0,A1,A1-3,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-09-00052B,A1-3 1M,A1,A1-3,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+23-08-00058B,A2-1 D0,A2,A2-1,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+23-08-00059B,A2-1 D14,A2,A2-1,D14,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+23-08-00061B,A2-2 D0,A2,A2-2,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+NSM_Day29,A2-2 1M,A2,A2-2,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,GSA-Human sample identifier; retained exactly as supplied.
+23-08-00067B,A2-2 Tumor baseline,A2,A2-2,Tumor baseline,Tumor tissue,Tumor tissue sample,Baseline,"Used for intratumoral overlap, bubble plot, and tumor newly expanding clone analyses."
+23-08-00068B,A2-2 Tumor post D14,A2,A2-2,Tumor post D14,Tumor tissue,Tumor tissue sample,Post-treatment D14,"Used for intratumoral overlap, bubble plot, and tumor newly expanding clone analyses."
+23-08-00064B,A2-2 D14 CARDF-TSA-DC,A2,A2-2,D14,CD3+ T cells after 10-day in vitro co-culture,PBMC-derived T-cell co-culture sample,CARDF-TSA-DC co-culture,Used to identify TSA-associated and TSA-associated hyperexpanded clones.
+26-07-00269B,A2-2 D14 CARDF-DC,A2,A2-2,D14,CD3+ T cells after 10-day in vitro co-culture,PBMC-derived T-cell co-culture sample,CARDF-DC co-culture,Comparator for TSA-associated clone identification.
+23-08-00065B,A3-1 D0,A3,A3-1,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+23-08-00066B,A3-1 D14,A3,A3-1,D14,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-01-00024B,A3-2 D0,A3,A3-2,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-01-00025B,A3-2 1M,A3,A3-2,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-01-00026B,A3-3 D0,A3,A3-3,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-01-00027B,A3-3 D14,A3,A3-3,D14,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+24-07-00087B,A3-4 D0,A3,A3-4,D0,Not specified in supplied sample inventory,Longitudinal patient sample,Baseline,
+24-02-00003B,A3-4 D14,A3,A3-4,D14,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+25-07-00011B,A3-4 1M,A3,A3-4,1M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
+25-07-00012B,A3-4 7M,A3,A3-4,7M,Not specified in supplied sample inventory,Longitudinal patient sample,Follow-up,
